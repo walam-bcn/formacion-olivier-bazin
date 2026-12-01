@@ -225,7 +225,7 @@
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.walambcn.com/salud-pelvica-urogenital-enfoque-del-curso#breadcrumb",
+      "@id": "https://www.walambcn.com/salud-pelvica#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -243,14 +243,14 @@
           "@type": "ListItem",
           "position": 3,
           "name": "Salud pélvica y enfoque del curso",
-          "item": "https://www.walambcn.com/salud-pelvica-urogenital-enfoque-del-curso"
+          "item": "https://www.walambcn.com/salud-pelvica"
         }
       ]
     },
     {
       "@type": "MedicalWebPage",
-      "@id": "https://www.walambcn.com/salud-pelvica-urogenital-enfoque-del-curso#webpage",
-      "url": "https://www.walambcn.com/salud-pelvica-urogenital-enfoque-del-curso",
+      "@id": "https://www.walambcn.com/salud-pelvica#webpage",
+      "url": "https://www.walambcn.com/salud-pelvica",
       "name": "Salud pélvica y urogenital | WA LAM",
       "description": "Salud pélvica y urogenital: cómo funciona la pelvis, el suelo pélvico y los órganos urogenitales, y los temas que se tratan en el curso de salud pélvica y manipulaciones urogenitales.",
       "inLanguage": "es-ES",
@@ -260,7 +260,7 @@
         "url": "https://www.walambcn.com"
       },
       "breadcrumb": {
-        "@id": "https://www.walambcn.com/salud-pelvica-urogenital-enfoque-del-curso#breadcrumb"
+        "@id": "https://www.walambcn.com/salud-pelvica#breadcrumb"
       },
       "publisher": {
         "@id": "https://www.walambcn.com/#clinica"
