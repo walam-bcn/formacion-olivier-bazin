@@ -363,6 +363,7 @@ b,strong,.explain .txt b{font-weight:600!important}
 .head,.explain .txt,.qbox,.faq .list,.explain .ilist,.mirror .qs,.mirror .mclose,.explain .quote,.evid .wrap>*:not(.head){max-width:800px!important;margin-left:auto!important;margin-right:auto!important}
 .explain .txt p,.head p,.qbox p,.faq p,.card p,.step p,li{line-height:24px!important;font-size:16px!important}
 .explain .btn-row{max-width:800px;margin-left:auto!important;margin-right:auto!important}
+.explain p.k{max-width:800px!important;margin-left:auto!important;margin-right:auto!important;text-align:left!important}
 @media(max-width:700px){.wrap{padding:0 22px!important}}
 .grid{gap:40px 48px!important}
 .hero{padding:96px 0 90px!important}
