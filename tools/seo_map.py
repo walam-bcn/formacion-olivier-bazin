@@ -518,8 +518,8 @@ SEO["suelo-pelvico-dolor-pelvico"].update({"quick": 'La **salud pélvica y uroge
 
 # Rosa (27 nov 2026): duplicado del hub de salud pélvica para la newsletter (noindex)
 import copy as _copy
-SEO["salud-pelvica-urogenital-newsletter"] = _copy.deepcopy(SEO["suelo-pelvico-dolor-pelvico"])
-SEO["salud-pelvica-urogenital-newsletter"].update({"title": "Salud pélvica y urogenital | WA LAM",
+SEO["salud-pelvica-urogenital-enfoque-del-curso"] = _copy.deepcopy(SEO["suelo-pelvico-dolor-pelvico"])
+SEO["salud-pelvica-urogenital-enfoque-del-curso"].update({"title": "Salud pélvica y urogenital | WA LAM",
     "desc": "Salud pélvica y urogenital: cómo funciona la pelvis, el suelo pélvico y los órganos urogenitales, y los temas que se tratan en el curso de salud pélvica y manipulaciones urogenitales."})
-URLS["salud-pelvica-urogenital-newsletter"] = "salud-pelvica-urogenital-newsletter"
-CA_SLUG["salud-pelvica-urogenital-newsletter"] = "salut-pelviana-urogenital-newsletter"
+URLS["salud-pelvica-urogenital-enfoque-del-curso"] = "salud-pelvica-urogenital-enfoque-del-curso"
+CA_SLUG["salud-pelvica-urogenital-enfoque-del-curso"] = "salut-pelviana-urogenital-enfocament-del-curs"

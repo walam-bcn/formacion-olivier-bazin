@@ -3428,10 +3428,10 @@ for _p in PAGES:
 
 # Rosa (27 nov 2026): duplicado del hub para la newsletter (sin visitas, fases, «¿Se reconoce…?», longevidad ni botones de reservar)
 _NL = _cp.deepcopy([x for x in PAGES if x["slug"] == "suelo-pelvico-dolor-pelvico"][0])
-_NL.update({"slug": "salud-pelvica-urogenital-newsletter", "newsletter": True, "no_quick": True, "related": [],
-            "nav": "Salud pélvica y urogenital (newsletter)", "h1": "Salud pélvica y urogenital", "sub": "",
+_NL.update({"slug": "salud-pelvica-urogenital-enfoque-del-curso", "newsletter": True, "no_quick": True, "related": [],
+            "nav": "Salud pélvica y enfoque del curso", "h1": "Salud pélvica y urogenital", "sub": "",
             "title": "Salud pélvica y urogenital | WA LAM",
-            "card": "Versión para la newsletter de la página de salud pélvica y urogenital, con los temas que se tratan en el curso. Sin visitas, fases ni botones de reservar."})
+            "card": "Salud pélvica y urogenital y temas que se tratan en el curso. Página para la newsletter y las landings del curso: sin visitas, fases ni botones de reservar."})
 _NL_OUT = ("¿Qué busca el tratamiento osteopático y cómo se organiza?", "Cómo es la primera visita", "La segunda visita",
            "¿Cuáles son las tres fases del tratamiento osteopático?")
 _NL["blocks"] = [b for b in _NL["blocks"] if b.get("h2") not in _NL_OUT and b.get("type") not in ("mirror", "visit", "phases")]

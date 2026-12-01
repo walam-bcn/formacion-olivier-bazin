@@ -1368,7 +1368,7 @@ def main():
         _h = re.sub(r">\s*(?:Escr[íi]b[ae]nos|Escriviu-nos|Escriu-nos|Reservar) per? WhatsApp\s*<", ">" + ("Reservar" if True else "") + "<", _h)
         _h = re.sub(r">\s*Escr[íi]b[ae]nos por WhatsApp\s*<", ">Reservar<", _h)
         import landings_content as _LC2
-        if p["slug"] in ("suelo-pelvico-dolor-pelvico", "salud-pelvica-urogenital-newsletter"):
+        if p["slug"] in ("suelo-pelvico-dolor-pelvico", "salud-pelvica-urogenital-enfoque-del-curso"):
             _BOLDMAP = {"cistalgias": "cistitis-repeticion-vejiga-dolorosa", "cistalgia": "cistitis-repeticion-vejiga-dolorosa", "cistàlgies": "cistitis-repeticion-vejiga-dolorosa", "cistàlgia": "cistitis-repeticion-vejiga-dolorosa",
                         "cistitis": "cistitis-repeticion-vejiga-dolorosa", "endometriosis": "dolor-menstrual-endometriosis", "endometriosi": "dolor-menstrual-endometriosis",
                         "incontinencia": "incontinencia-urinaria-esfuerzo", "incontinència": "incontinencia-urinaria-esfuerzo", "prolapso": "prolapso-organos-pelvicos", "prolapse": "prolapso-organos-pelvicos", "ptosis": "prolapso-organos-pelvicos", "ptosi": "prolapso-organos-pelvicos",
@@ -1406,7 +1406,7 @@ def main():
                 S = SEO[p["slug"]]; w.writerow(["/" + p["slug"], S["title"], fix_bonos(S["desc"]), plain(p["h1"]), S["kw"], "; ".join(S["kws"]), S["ca"]])
     rows = []
     import landings_content as _LC
-    _pri = ["salud-pelvica-urogenital-newsletter", "suelo-pelvico-dolor-pelvico"] + [x for x in _LC.PELVIC_OSTEO if x != "suelo-pelvico-dolor-pelvico"] + \
+    _pri = ["salud-pelvica-urogenital-enfoque-del-curso", "suelo-pelvico-dolor-pelvico"] + [x for x in _LC.PELVIC_OSTEO if x != "suelo-pelvico-dolor-pelvico"] + \
            [x for x in _LC.OLIVIER_PAGES if x not in _LC.PELVIC_OSTEO and x != "suelo-pelvico-dolor-pelvico"]
     _pri = [x for x in dict.fromkeys(_pri) if x in BYSLUG]
     _card = lambda x: (f'<a class="card" href="{x["slug"]}.html" target="_self"><span class="k">/{x["slug"]}</span><h3>{fmt(x["nav"])}</h3><p>{fmt(x["card"])}</p></a>')

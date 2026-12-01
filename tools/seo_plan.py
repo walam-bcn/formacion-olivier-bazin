@@ -225,4 +225,4 @@ ASK.append('PENDIENTE · Cuando estén subidas todas las landings · Conectar la
 ASK.append('PENDIENTE · Traducciones de la web en Wix Multilingüe (todas de una vez, más adelante) · El catalán ya está añadido en «Traducción manual» y OCULTO. Quedan unas 50.000 palabras de traducción automática; la web entera tiene 52.270 (casi todo es el blog), así que traducir solo las páginas principales: Inicio, Sobre mí, Método Integrativo, Tratamientos, Reservar (catálogo), Olivier Bazin – Formaciones, Contacto, Newsletter, más menú y pie. Sin blog, eventos, academia ni tienda. Luego añadir inglés, francés y alemán con las mismas páginas (o con textos preparados aquí, sin gastar palabras). Revisar SEO de cada página, poner Visible y Publicar. La newsletter se queda solo en castellano.')
 
 # Rosa (27 nov 2026): duplicado para la newsletter (noindex)
-RESEARCH["salud-pelvica-urogenital-newsletter"] = list(RESEARCH["suelo-pelvico-dolor-pelvico"])
+RESEARCH["salud-pelvica-urogenital-enfoque-del-curso"] = list(RESEARCH["suelo-pelvico-dolor-pelvico"])

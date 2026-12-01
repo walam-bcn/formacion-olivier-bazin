@@ -89,133 +89,133 @@
       "availableService": [
         {
           "@type": "MedicalTherapy",
-          "name": "Programas RE:TRACE",
-          "url": "https://www.walambcn.com/metodo-integrativo-sarri%C3%A0-sant-gervasi-barcelona"
+          "name": "Programes RE:TRACE",
+          "url": "https://www.walambcn.com/ca/programes-re-trace"
         },
         {
           "@type": "MedicalTherapy",
-          "name": "Osteopatía",
-          "url": "https://www.walambcn.com/tratamientos-sarri%C3%A0-sant-gervasi-barcelona/osteopatia-sarria-sant-gervasi"
+          "name": "Osteopatia",
+          "url": "https://www.walambcn.com/ca/tractaments-sarria-sant-gervasi-barcelona/osteopatia-sarria-sant-gervasi"
         },
         {
           "@type": "MedicalTherapy",
-          "name": "Osteopatía visceral",
-          "url": "https://www.walambcn.com/tratamientos-sarri%C3%A0-sant-gervasi-barcelona/osteopatia-visceral-barcelona"
+          "name": "Osteopatia visceral",
+          "url": "https://www.walambcn.com/ca/tractaments-sarria-sant-gervasi-barcelona/osteopatia-visceral-barcelona"
         },
         {
           "@type": "MedicalTherapy",
-          "name": "Osteopatía craneosacral",
-          "url": "https://www.walambcn.com/tratamientos-sarri%C3%A0-sant-gervasi-barcelona/osteopatia-craneosacral-barcelona"
+          "name": "Osteopatia craniosacral",
+          "url": "https://www.walambcn.com/ca/tractaments-sarria-sant-gervasi-barcelona/osteopatia-craniosacral-barcelona"
         },
         {
           "@type": "MedicalTherapy",
-          "name": "Manipulación neural y neurovisceral",
-          "url": "https://www.walambcn.com/tratamientos-sarri%C3%A0-sant-gervasi-barcelona/manipulaciones-neuroviscerales"
+          "name": "Manipulació neural i neurovisceral",
+          "url": "https://www.walambcn.com/ca/tractaments-sarria-sant-gervasi-barcelona/manipulacions-neuroviscerals"
         },
         {
           "@type": "MedicalTherapy",
-          "name": "Pérdida de peso",
-          "url": "https://www.walambcn.com/tratamientos-sarri%C3%A0-sant-gervasi-barcelona/perdida-de-peso"
+          "name": "Pèrdua de pes",
+          "url": "https://www.walambcn.com/ca/tractaments-sarria-sant-gervasi-barcelona/perdua-de-pes"
         },
         {
           "@type": "MedicalTherapy",
-          "name": "Dejar de fumar con acupuntura",
-          "url": "https://www.walambcn.com/tratamientos-sarri%C3%A0-sant-gervasi-barcelona/acupuntura-dejar-de-fumar"
+          "name": "Deixar de fumar amb acupuntura",
+          "url": "https://www.walambcn.com/ca/tractaments-sarria-sant-gervasi-barcelona/acupuntura-deixar-de-fumar"
         },
         {
           "@type": "MedicalTherapy",
-          "name": "Acupuntura y medicina tradicional china",
-          "url": "https://www.walambcn.com/tratamientos-sarri%C3%A0-sant-gervasi-barcelona/acupuntura-medicina-tradicional-china"
+          "name": "Acupuntura i medicina tradicional xinesa",
+          "url": "https://www.walambcn.com/ca/tractaments-sarria-sant-gervasi-barcelona/acupuntura-medicina-tradicional-xinesa"
         },
         {
           "@type": "MedicalTherapy",
           "name": "PNIE",
-          "url": "https://www.walambcn.com/tratamientos-sarri%C3%A0-sant-gervasi-barcelona/pni-pnie-barcelona"
+          "url": "https://www.walambcn.com/ca/tractaments-sarria-sant-gervasi-barcelona/pni-pnie-barcelona"
         },
         {
           "@type": "MedicalTherapy",
-          "name": "Nutrición y salud intestinal",
-          "url": "https://www.walambcn.com/tratamientos-sarri%C3%A0-sant-gervasi-barcelona/nutricion-barcelona"
+          "name": "Nutrició i salut intestinal",
+          "url": "https://www.walambcn.com/ca/tractaments-sarria-sant-gervasi-barcelona/nutricio-barcelona"
         },
         {
           "@type": "MedicalTherapy",
-          "name": "Drenaje linfático manual",
-          "url": "https://www.walambcn.com/tratamientos-sarri%C3%A0-sant-gervasi-barcelona/drenaje-linfatico-manual"
+          "name": "Drenatge limfàtic manual",
+          "url": "https://www.walambcn.com/ca/tractaments-sarria-sant-gervasi-barcelona/drenatge-limfatic-manual"
         },
         {
           "@type": "MedicalTherapy",
-          "name": "Drenaje linfático en el embarazo",
-          "url": "https://www.walambcn.com/tratamientos-sarri%C3%A0-sant-gervasi-barcelona/drenaje-linfatico-embarazo"
+          "name": "Drenatge limfàtic en l'embaràs",
+          "url": "https://www.walambcn.com/ca/tractaments-sarria-sant-gervasi-barcelona/drenatge-limfatic-embaras"
         },
         {
           "@type": "MedicalTherapy",
-          "name": "Drenaje linfático manual postoperatorio",
-          "url": "https://www.walambcn.com/tratamientos-sarri%C3%A0-sant-gervasi-barcelona/drenaje-linfatico-postoperatorio"
+          "name": "Drenatge limfàtic manual postoperatori",
+          "url": "https://www.walambcn.com/ca/tractaments-sarria-sant-gervasi-barcelona/drenatge-limfatic-postoperatori"
         },
         {
           "@type": "MedicalTherapy",
-          "name": "Drenaje linfático para linfedema",
-          "url": "https://www.walambcn.com/tratamientos-sarri%C3%A0-sant-gervasi-barcelona/drenaje-linfatico-linfedema"
+          "name": "Drenatge limfàtic per al limfedema",
+          "url": "https://www.walambcn.com/ca/tractaments-sarria-sant-gervasi-barcelona/drenatge-limfatic-limfedema"
         },
         {
           "@type": "MedicalTherapy",
-          "name": "Masaje terapéutico",
-          "url": "https://www.walambcn.com/tratamientos-sarri%C3%A0-sant-gervasi-barcelona/masaje-terapeutico"
+          "name": "Massatge terapèutic",
+          "url": "https://www.walambcn.com/ca/tractaments-sarria-sant-gervasi-barcelona/massatge-terapeutic"
         },
         {
           "@type": "MedicalTherapy",
-          "name": "Reflexología podal",
-          "url": "https://www.walambcn.com/tratamientos-sarri%C3%A0-sant-gervasi-barcelona/reflexologia-podal"
+          "name": "Reflexologia podal",
+          "url": "https://www.walambcn.com/ca/tractaments-sarria-sant-gervasi-barcelona/reflexologia-podal"
         },
         {
           "@type": "MedicalTherapy",
-          "name": "Yoga terapéutico",
-          "url": "https://www.walambcn.com/tratamientos-sarri%C3%A0-sant-gervasi-barcelona/yoga-terapeutico"
+          "name": "Ioga terapèutic",
+          "url": "https://www.walambcn.com/ca/tractaments-sarria-sant-gervasi-barcelona/ioga-terapeutic"
         },
         {
           "@type": "MedicalTherapy",
           "name": "Qigong (chi kung)",
-          "url": "https://www.walambcn.com/tratamientos-sarri%C3%A0-sant-gervasi-barcelona/qigong-chi-kung"
+          "url": "https://www.walambcn.com/ca/tractaments-sarria-sant-gervasi-barcelona/qigong-chikung"
         },
         {
           "@type": "MedicalTherapy",
-          "name": "Fascia y liberación miofascial",
-          "url": "https://www.walambcn.com/osteopatia-fascia-barcelona"
+          "name": "Fàscia i alliberament miofascial",
+          "url": "https://www.walambcn.com/ca/osteopatia-fascia-barcelona"
         },
         {
           "@type": "MedicalTherapy",
-          "name": "Osteopatía y trauma",
-          "url": "https://www.walambcn.com/osteopatia-trauma"
+          "name": "Osteopatia i trauma",
+          "url": "https://www.walambcn.com/ca/osteopatia-trauma"
         },
         {
           "@type": "MedicalTherapy",
-          "name": "Osteopatía en bebés y niños",
-          "url": "https://www.walambcn.com/tratamientos-sarri%C3%A0-sant-gervasi-barcelona/osteopatia-bebes-ninos"
+          "name": "Osteopatia en nadons i infants",
+          "url": "https://www.walambcn.com/ca/tractaments-sarria-sant-gervasi-barcelona/osteopatia-nadons-infants"
         },
         {
           "@type": "MedicalTherapy",
-          "name": "Clases de estiramientos",
-          "url": "https://www.walambcn.com/tratamientos-sarri%C3%A0-sant-gervasi-barcelona/clases-de-estiramientos"
+          "name": "Classes d'estiraments",
+          "url": "https://www.walambcn.com/ca/tractaments-sarria-sant-gervasi-barcelona/classes-estiraments"
         },
         {
           "@type": "MedicalTherapy",
           "name": "Reiki",
-          "url": "https://www.walambcn.com/tratamientos-sarri%C3%A0-sant-gervasi-barcelona/reiki"
+          "url": "https://www.walambcn.com/ca/tractaments-sarria-sant-gervasi-barcelona/reiki-barcelona"
         },
         {
           "@type": "MedicalTherapy",
-          "name": "Nervio vago y teoría polivagal",
-          "url": "https://www.walambcn.com/osteopatia-nervio-vago-teoria-polivagal"
+          "name": "Nervi vague i teoria polivagal",
+          "url": "https://www.walambcn.com/ca/osteopatia-nervi-vague-teoria-polivagal"
         },
         {
           "@type": "MedicalTherapy",
           "name": "Mindfulness",
-          "url": "https://www.walambcn.com/tratamientos-sarri%C3%A0-sant-gervasi-barcelona/mindfulness"
+          "url": "https://www.walambcn.com/ca/tractaments-sarria-sant-gervasi-barcelona/mindfulness-barcelona"
         },
         {
           "@type": "MedicalTherapy",
-          "name": "Fisioterapia",
-          "url": "https://www.walambcn.com/tratamientos-sarri%C3%A0-sant-gervasi-barcelona/fisioterapia"
+          "name": "Fisioteràpia",
+          "url": "https://www.walambcn.com/ca/tractaments-sarria-sant-gervasi-barcelona/fisioterapia-sarria-sant-gervasi"
         }
       ],
       "sameAs": [
@@ -225,7 +225,7 @@
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.walambcn.com/salud-pelvica-urogenital-newsletter#breadcrumb",
+      "@id": "https://www.walambcn.com/ca/salut-pelviana-urogenital-enfocament-del-curs#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -236,39 +236,39 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "¿En qué le puedo ayudar?",
-          "item": "https://www.walambcn.com/tratamientos-sarri%C3%A0-sant-gervasi-barcelona"
+          "name": "En què puc ser-li útil?",
+          "item": "https://www.walambcn.com/ca/tractaments-sarria-sant-gervasi-barcelona"
         },
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Salud pélvica y urogenital (newsletter)",
-          "item": "https://www.walambcn.com/salud-pelvica-urogenital-newsletter"
+          "name": "Salut pelviana i enfocament del curs",
+          "item": "https://www.walambcn.com/ca/salut-pelviana-urogenital-enfocament-del-curs"
         }
       ]
     },
     {
       "@type": "MedicalWebPage",
-      "@id": "https://www.walambcn.com/salud-pelvica-urogenital-newsletter#webpage",
-      "url": "https://www.walambcn.com/salud-pelvica-urogenital-newsletter",
-      "name": "Salud pélvica y urogenital | WA LAM",
-      "description": "Salud pélvica y urogenital: cómo funciona la pelvis, el suelo pélvico y los órganos urogenitales, y los temas que se tratan en el curso de salud pélvica y manipulaciones urogenitales.",
-      "inLanguage": "es-ES",
+      "@id": "https://www.walambcn.com/ca/salut-pelviana-urogenital-enfocament-del-curs#webpage",
+      "url": "https://www.walambcn.com/ca/salut-pelviana-urogenital-enfocament-del-curs",
+      "name": "Salut pelviana i urogenital | WA LAM",
+      "description": "Salut pelviana i urogenital: com funciona la pelvis, el sòl pelvià i els òrgans urogenitals, i els temes que es tracten al curs de salut pelviana i manipulacions urogenitals.",
+      "inLanguage": "ca-ES",
       "isPartOf": {
         "@type": "WebSite",
         "name": "WA LAM",
         "url": "https://www.walambcn.com"
       },
       "breadcrumb": {
-        "@id": "https://www.walambcn.com/salud-pelvica-urogenital-newsletter#breadcrumb"
+        "@id": "https://www.walambcn.com/ca/salut-pelviana-urogenital-enfocament-del-curs#breadcrumb"
       },
       "publisher": {
         "@id": "https://www.walambcn.com/#clinica"
       },
       "lastReviewed": "2026-11-18",
       "dateModified": "2026-11-18",
-      "keywords": "salud pélvica Barcelona, suelo pélvico Barcelona, osteopatía suelo pélvico Barcelona, salud pélvica mujer Barcelona, osteopatía urogenital, suelo pélvico Sant Gervasi, valoración suelo pélvico",
-      "primaryImageOfPage": "https://walam-bcn.github.io/formacion-olivier-bazin/landings/og/salud-pelvica-urogenital-newsletter.png",
+      "keywords": "salud pélvica Barcelona, suelo pélvico Barcelona, osteopatia sòl pelvià Barcelona, salud pélvica mujer Barcelona, osteopatia urogenital, suelo pélvico Sant Gervasi, valoración suelo pélvico",
+      "primaryImageOfPage": "https://walam-bcn.github.io/formacion-olivier-bazin/landings/og/salud-pelvica-urogenital-enfoque-del-curso.png",
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": [
@@ -289,7 +289,7 @@
       },
       "about": {
         "@type": "MedicalCondition",
-        "name": "Salud pélvica femenina",
+        "name": "Salut pelviana femenina",
         "possibleTreatment": []
       },
       "citation": [
