@@ -3442,3 +3442,12 @@ for _b in _NL["blocks"]:
 PAGES.append(_NL)
 _NOPRICE.add(_NL["slug"])
 _NL["faq"] = [q for q in _NL.get("faq", []) if not q[0].startswith("¿Cómo pido cita")]
+# Rosa (1 dic 2026): newsletter sin preguntas frecuentes, sin «día a día», sin «cuándo consultar» y sin «Ejercicios de suelo pélvico»
+_NL["faq"] = []
+_NL["blocks"] = [b for b in _NL["blocks"] if b.get("h2") not in ("¿Qué puedo hacer en el día a día para cuidar mi salud pélvica?", "¿Cuándo debo consultar con mi médico?")]
+for _b in _NL["blocks"]:
+    if _b.get("_id") == "temas-del-curso":
+        _b["paras"] = [x for x in _b["paras"] if "(ejercicios-suelo-pelvico)" not in x]
+for _b in _NL["blocks"]:
+    if isinstance(_b.get("paras"), list):
+        _b["paras"] = [_re.sub(r"\s*Si quiere conocer la musculatura y cómo entrenarla,[^.]*?\(ejercicios-suelo-pelvico\)[^.]*\.", "", x) for x in _b["paras"]]
