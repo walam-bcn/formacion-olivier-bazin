@@ -1332,8 +1332,9 @@ R["dumoulin"] = _r("Dumoulin C, Cacciari LP, Hay-Smith EJC, 2018. «Pelvic floor
 OB_URL = "https://www.walambcn.com/formacion-avanzada-internacional-osteopatia-urogenital-salud-pelvica"
 def uro_pro():
     return {"type": "explain", "eyebrow": "Para profesionales", "h2": '¿Busca una formación avanzada en salud pélvica y manipulaciones urogenitales?',
-            "paras": ['Formación especializada para **médicos y profesionales sanitarios** que quieren ir más allá en el tratamiento de las disfunciones pélvicas femeninas. La imparte **Olivier Bazin, D.O., MRO(F)**, fisioterapeuta y osteópata, **referente internacional** y coautor de «Visceral Manipulation for Female Pelvic Disorders» (Elsevier). WA LAM la organiza en Barcelona, por primera vez en España.', '[Ver programa, fechas e inscripción](https://www.walambcn.com/formacion-avanzada-internacional-osteopatia-urogenital-salud-pelvica) · [Más información sobre la formación](https://walam-bcn.github.io/formacion-olivier-bazin/).'],
-            "list_title": 'La formación incluye:', "list": ['**Seminario 1 · UGM:** manipulación urogenital para los trastornos pélvicos, con abordaje externo', '**Seminario 2 · VMFPD:** manipulación visceral para los trastornos pélvicos femeninos', 'Dos módulos complementarios de una misma formación: 6 días intensivos presenciales en Barcelona', 'Traducción al castellano y certificado de asistencia', 'Próximas fechas: Urogenital I, 5–7 de mayo de 2028 · Urogenital II, 1–3 de septiembre de 2028']}
+            "intro": 'Fórmese con un referente internacional.',
+            "paras": ['**Olivier Bazin, D.O., MRO(F)**, fisioterapeuta y osteópata con **40 años de experiencia docente** en Europa, Estados Unidos y Asia, es uno de los grandes **referentes internacionales** en salud pélvica y urogenital y coautor de «Visceral Manipulation for Female Pelvic Disorders» (Elsevier). Por primera vez en España, WA LAM organiza en Barcelona su formación completa.', 'Formación especializada para **osteópatas, fisioterapeutas, médicos y profesionales sanitarios** que quieren ir más allá en el abordaje de los trastornos pélvicos y urogenitales.', '[Ver programa, fechas e inscripción](https://www.walambcn.com/formacion-avanzada-internacional-osteopatia-urogenital-salud-pelvica) · [Más información sobre la formación](https://walam-bcn.github.io/formacion-olivier-bazin/) · [Temario](https://walam-bcn.github.io/formacion-olivier-bazin/Temario-UGM-walam.pdf).'],
+            "list_title": 'La formación incluye:', "list": ['**Seminario 1 · UGM:** manipulación urogenital para los trastornos pélvicos, con abordaje externo', '**Seminario 2 · VMFPD:** manipulación visceral para los trastornos pélvicos femeninos', 'Dos módulos complementarios de una misma formación: 6 días intensivos presenciales en Barcelona', 'Impartido en inglés con **traducción simultánea al castellano**', 'Certificado de asistencia', 'Próximas fechas: Seminario 2 (VMFPD), 5–7 de febrero de 2027 · Seminario 1 (UGM), 26–28 de marzo de 2027']}
 UG_NOTE = "En WA LAM el abordaje es siempre externo y se dirige a mujeres."
 
 def uro_page(slug, nav, card, title, desc, about, h1, sub, lead, facts, wa, mirror_h2, qs, close, ex1_h2, ex1, ex2_h2, ex2, ev, refs, faq, related, cta_h2):
@@ -3451,3 +3452,15 @@ for _b in _NL["blocks"]:
 for _b in _NL["blocks"]:
     if isinstance(_b.get("paras"), list):
         _b["paras"] = [_re.sub(r"\s*Si quiere conocer la musculatura y cómo entrenarla,[^.]*?\(ejercicios-suelo-pelvico\)[^.]*\.", "", x) for x in _b["paras"]]
+
+# Rosa (1 dic 2026): bloque de formación unificado en todas las páginas (fechas 2027, traducción simultánea, referente internacional)
+for _p in PAGES:
+    for _i, _b in enumerate(_p["blocks"]):
+        if _b.get("h2") == "¿Busca una formación avanzada en salud pélvica y manipulaciones urogenitales?":
+            _nb = uro_pro(); _nb["eyebrow"] = _b.get("eyebrow", _nb["eyebrow"])
+            if _b.get("_id"): _nb["_id"] = _b["_id"]
+            _p["blocks"][_i] = _nb
+# Rosa (1 dic 2026): botón «Temario» en «¿Qué es la salud pélvica y urogenital?» de la página de la newsletter
+for _b in _NL["blocks"]:
+    if _b.get("h2") == "¿Qué es la salud pélvica y urogenital?":
+        _b["link_btn"] = ["Temario", "https://walam-bcn.github.io/formacion-olivier-bazin/Temario-UGM-walam.pdf"]
