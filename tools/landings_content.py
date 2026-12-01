@@ -3463,4 +3463,4 @@ for _p in PAGES:
 # Rosa (1 dic 2026): botón «Temario» en «¿Qué es la salud pélvica y urogenital?» de la página de la newsletter
 for _b in _NL["blocks"]:
     if _b.get("h2") == "¿Qué es la salud pélvica y urogenital?":
-        _b["link_btn"] = ["Ver el temario de la formación", "https://walam-bcn.github.io/formacion-olivier-bazin/Temario-UGM-walam.pdf"]
+        _b["link_btn"] = ["Ver el temario de la formación", "https://walam-bcn.github.io/formacion-olivier-bazin/Temario-UGM-walam.pdf", "tq"]
