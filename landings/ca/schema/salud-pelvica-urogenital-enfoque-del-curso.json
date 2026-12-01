@@ -251,8 +251,8 @@
       "@type": "MedicalWebPage",
       "@id": "https://www.walambcn.com/ca/formacio-sol-pelvia#webpage",
       "url": "https://www.walambcn.com/ca/formacio-sol-pelvia",
-      "name": "Salut pelviana i urogenital | WA LAM",
-      "description": "Salut pelviana i urogenital: com funciona la pelvis, el sòl pelvià i els òrgans urogenitals, i els temes que es tracten al curs de salut pelviana i manipulacions urogenitals.",
+      "name": "Salud pélvica y urogenital: enfoque del curso | WA LAM",
+      "description": "Qué es la salud pélvica y urogenital, cómo funciona el suelo pélvico y qué temas trata la formación en salud pélvica y manipulaciones urogenitales.",
       "inLanguage": "ca-ES",
       "isPartOf": {
         "@type": "WebSite",
@@ -267,7 +267,7 @@
       },
       "lastReviewed": "2026-11-18",
       "dateModified": "2026-11-18",
-      "keywords": "salud pélvica Barcelona, suelo pélvico Barcelona, osteopatia sòl pelvià Barcelona, salud pélvica mujer Barcelona, osteopatia urogenital, suelo pélvico Sant Gervasi, valoración suelo pélvico",
+      "keywords": "formación suelo pélvico, formación salud pélvica, curso suelo pélvico, manipulaciones urogenitales, salud pélvica y urogenital",
       "primaryImageOfPage": "https://walam-bcn.github.io/formacion-olivier-bazin/landings/og/salud-pelvica-urogenital-enfoque-del-curso.png",
       "speakable": {
         "@type": "SpeakableSpecification",
