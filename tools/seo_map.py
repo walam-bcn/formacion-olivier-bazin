@@ -521,5 +521,5 @@ import copy as _copy
 SEO["salud-pelvica-urogenital-enfoque-del-curso"] = _copy.deepcopy(SEO["suelo-pelvico-dolor-pelvico"])
 SEO["salud-pelvica-urogenital-enfoque-del-curso"].update({"title": "Salud pélvica y urogenital | WA LAM",
     "desc": "Salud pélvica y urogenital: cómo funciona la pelvis, el suelo pélvico y los órganos urogenitales, y los temas que se tratan en el curso de salud pélvica y manipulaciones urogenitales."})
-URLS["salud-pelvica-urogenital-enfoque-del-curso"] = "formacion-salud-pelvica"
-CA_SLUG["salud-pelvica-urogenital-enfoque-del-curso"] = "formacio-salut-pelviana"
+URLS["salud-pelvica-urogenital-enfoque-del-curso"] = "formacion-suelo-pelvico"
+CA_SLUG["salud-pelvica-urogenital-enfoque-del-curso"] = "formacio-sol-pelvia"

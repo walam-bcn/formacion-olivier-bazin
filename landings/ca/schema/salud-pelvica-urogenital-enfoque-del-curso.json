@@ -225,7 +225,7 @@
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.walambcn.com/ca/formacio-salut-pelviana#breadcrumb",
+      "@id": "https://www.walambcn.com/ca/formacio-sol-pelvia#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -243,14 +243,14 @@
           "@type": "ListItem",
           "position": 3,
           "name": "Salut pelviana i enfocament del curs",
-          "item": "https://www.walambcn.com/ca/formacio-salut-pelviana"
+          "item": "https://www.walambcn.com/ca/formacio-sol-pelvia"
         }
       ]
     },
     {
       "@type": "MedicalWebPage",
-      "@id": "https://www.walambcn.com/ca/formacio-salut-pelviana#webpage",
-      "url": "https://www.walambcn.com/ca/formacio-salut-pelviana",
+      "@id": "https://www.walambcn.com/ca/formacio-sol-pelvia#webpage",
+      "url": "https://www.walambcn.com/ca/formacio-sol-pelvia",
       "name": "Salut pelviana i urogenital | WA LAM",
       "description": "Salut pelviana i urogenital: com funciona la pelvis, el sòl pelvià i els òrgans urogenitals, i els temes que es tracten al curs de salut pelviana i manipulacions urogenitals.",
       "inLanguage": "ca-ES",
@@ -260,7 +260,7 @@
         "url": "https://www.walambcn.com"
       },
       "breadcrumb": {
-        "@id": "https://www.walambcn.com/ca/formacio-salut-pelviana#breadcrumb"
+        "@id": "https://www.walambcn.com/ca/formacio-sol-pelvia#breadcrumb"
       },
       "publisher": {
         "@id": "https://www.walambcn.com/#clinica"
