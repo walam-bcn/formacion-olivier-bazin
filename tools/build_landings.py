@@ -455,7 +455,7 @@ def head(p):
     ld = schema(p)
     can = canon(p["slug"]) if p["slug"] != "index" else SITE["base"]
     og = SITE["og_base"] + p["slug"] + ".png"
-    robots = "noindex,nofollow" if p["slug"] in ("index", "guia-seo") else "noindex,follow" if p.get("newsletter") else "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1"
+    robots = "noindex,nofollow" if p["slug"] in ("index", "guia-seo") else "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1"
     return f"""<!DOCTYPE html><html lang="{"ca-ES" if LANG == "ca" else "es-ES"}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
