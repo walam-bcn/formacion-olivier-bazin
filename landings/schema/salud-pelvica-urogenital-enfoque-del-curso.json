@@ -251,8 +251,8 @@
       "@type": "MedicalWebPage",
       "@id": "https://www.walambcn.com/formacion-suelo-pelvico#webpage",
       "url": "https://www.walambcn.com/formacion-suelo-pelvico",
-      "name": "Salud pélvica y urogenital: enfoque del curso | WA LAM",
-      "description": "Qué es la salud pélvica y urogenital, cómo funciona el suelo pélvico y qué temas trata la formación en salud pélvica y manipulaciones urogenitales.",
+      "name": "Formación en suelo pélvico en Barcelona | WA LAM",
+      "description": "Formación en suelo pélvico y manipulaciones urogenitales en Barcelona con Olivier Bazin, referente internacional. Temario, enfoque y salud pélvica.",
       "inLanguage": "es-ES",
       "isPartOf": {
         "@type": "WebSite",
@@ -267,7 +267,7 @@
       },
       "lastReviewed": "2026-11-18",
       "dateModified": "2026-11-18",
-      "keywords": "formación suelo pélvico, formación salud pélvica, curso suelo pélvico, manipulaciones urogenitales, salud pélvica y urogenital",
+      "keywords": "formación suelo pélvico Barcelona, curso suelo pélvico, formación suelo pélvico fisioterapeutas, formación salud pélvica, manipulaciones urogenitales, Olivier Bazin",
       "primaryImageOfPage": "https://walam-bcn.github.io/formacion-olivier-bazin/landings/og/salud-pelvica-urogenital-enfoque-del-curso.png",
       "speakable": {
         "@type": "SpeakableSpecification",

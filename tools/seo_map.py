@@ -519,7 +519,7 @@ SEO["suelo-pelvico-dolor-pelvico"].update({"quick": 'La **salud pélvica y uroge
 # Rosa (27 nov 2026): duplicado del hub de salud pélvica para la newsletter (noindex)
 import copy as _copy
 SEO["salud-pelvica-urogenital-enfoque-del-curso"] = _copy.deepcopy(SEO["suelo-pelvico-dolor-pelvico"])
-SEO["salud-pelvica-urogenital-enfoque-del-curso"].update({"title": "Salud pélvica y urogenital: enfoque del curso | WA LAM", "kw": "formación suelo pélvico", "kws": ["formación salud pélvica", "curso suelo pélvico", "manipulaciones urogenitales", "salud pélvica y urogenital"],
-    "desc": "Qué es la salud pélvica y urogenital, cómo funciona el suelo pélvico y qué temas trata la formación en salud pélvica y manipulaciones urogenitales."})
+SEO["salud-pelvica-urogenital-enfoque-del-curso"].update({"title": "Formación en suelo pélvico en Barcelona | WA LAM", "kw": "formación suelo pélvico Barcelona", "kws": ["curso suelo pélvico", "formación suelo pélvico fisioterapeutas", "formación salud pélvica", "manipulaciones urogenitales", "Olivier Bazin"],
+    "desc": "Formación en suelo pélvico y manipulaciones urogenitales en Barcelona con Olivier Bazin, referente internacional. Temario, enfoque y salud pélvica."})
 URLS["salud-pelvica-urogenital-enfoque-del-curso"] = "formacion-suelo-pelvico"
 CA_SLUG["salud-pelvica-urogenital-enfoque-del-curso"] = "formacio-sol-pelvia"

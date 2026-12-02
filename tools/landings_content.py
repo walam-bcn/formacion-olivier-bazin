@@ -3429,8 +3429,8 @@ for _p in PAGES:
 # Rosa (27 nov 2026): duplicado del hub para la newsletter (sin visitas, fases, «¿Se reconoce…?», longevidad ni botones de reservar)
 _NL = _cp.deepcopy([x for x in PAGES if x["slug"] == "suelo-pelvico-dolor-pelvico"][0])
 _NL.update({"slug": "salud-pelvica-urogenital-enfoque-del-curso", "newsletter": True, "no_quick": True, "related": [],
-            "nav": "Salud pélvica y enfoque del curso", "h1": "Salud pélvica y urogenital", "sub": "",
-            "title": "Salud pélvica y urogenital | WA LAM",
+            "nav": "Salud pélvica y enfoque del curso", "h1": "Salud pélvica y urogenital: formación en suelo pélvico", "sub": "",
+            "title": "Formación en suelo pélvico en Barcelona | WA LAM",
             "card": "Salud pélvica y urogenital y temas que se tratan en el curso. Página para la newsletter y las landings del curso: sin visitas, fases ni botones de reservar."})
 _NL_OUT = ("¿Qué busca el tratamiento osteopático y cómo se organiza?", "Cómo es la primera visita", "La segunda visita",
            "¿Cuáles son las tres fases del tratamiento osteopático?")
