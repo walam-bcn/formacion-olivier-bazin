@@ -1397,6 +1397,16 @@ def main():
             _h = re.sub(r'<a class="btn btn-tq"[^>]*>\s*Reservar\s*</a>', "", _h)
             _h = re.sub(r'<a [^>]*class="[^"]*\bbtn\b[^"]*"[^>]*href="https://wa\.me[^"]*"[^>]*>[^<]*</a>', "", _h)
             _h = re.sub(r'<a [^>]*href="https://wa\.me[^"]*"[^>]*class="[^"]*\bbtn\b[^"]*"[^>]*>[^<]*</a>', "", _h)
+        if p["slug"] != "guia-seo":  # Rosa (4 dic 2026): ningún precio en las landings
+            _h = re.sub(r'<details>\s*<summary>[^<]*(?:[Cc]uesta|[Cc]osta|[Pp]recio|[Pp]reu|[Tt]arifa|[Ii]mport)[^<]*</summary>(?:[^<]|<(?!/details>))*</details>', '', _h)
+            _parts = re.split(r'(<script\b.*?</script>|<style\b.*?</style>|<[^>]+>)', _h, flags=re.S)
+            for _i, _t in enumerate(_parts):
+                if _t and not _t.startswith('<') and ('€' in _t or 'precio indicado' in _t or 'preu indicat' in _t):
+                    _t = re.sub(r'[^.!?;<>]*\d[\d.,]*\s?€[^.!?<>]*[.!?;]?\s*', '', _t)
+                    _parts[_i] = re.sub(r'[^.<>]*(?:precio indicado|preu indicat)[^.<>]*\.\s*', '', _t)
+            _h = ''.join(_parts)
+            _h = re.sub(r'<(p|li|span)(?:\s[^>]{0,200})?>\s*</\1>', '', _h)
+            _h = re.sub(r'(?i) +y precio(?=<)| +i preu(?=<)', '', _h)
         if p["slug"] in _LC2._NOPRICE or p.get("newsletter"):
             _h = re.sub(r"\s*\((?:[^()<>]{0,40}?)\d+\s?€(?:[^()<>]{0,40}?)\)", "", _h)
         (out / f"{p['slug']}.html").write_text(_h, encoding="utf-8")

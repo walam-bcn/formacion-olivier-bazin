@@ -3464,3 +3464,46 @@ for _p in PAGES:
 for _b in _NL["blocks"]:
     if _b.get("h2") == "¿Qué es la salud pélvica y urogenital?":
         _b["link_btn"] = ["Ver el temario de la formación", "https://walam-bcn.github.io/formacion-olivier-bazin/Temario-UGM-walam.pdf", "tq"]
+
+# Rosa (4 dic 2026): sin «Ficha del servicio» ni precios en ninguna página (el importe está en Servicios)
+for _p in PAGES:
+    _p["blocks"] = [b for b in _p["blocks"] if not (b.get("type") == "pro" and not b.get("_id"))]
+    _NOPRICE.add(_p["slug"])
+
+# Rosa (4 dic 2026): orden de la página de osteopatía, sin repeticiones, tres vertientes y dolor de cabeza o migraña
+for _p in PAGES:
+    if _p["slug"] != "osteopatia-sarria-sant-gervasi":
+        continue
+    _B = _p["blocks"]
+    def _g(h=None, t=None, i=None):
+        for b in _B:
+            if (h and b.get("h2") == h) or (t and b.get("type") == t) or (i and b.get("_id") == i):
+                return b
+    for b in _B:
+        if b.get("type") == "mirror":
+            b["qs"] = ["¿Tiene dolor de cabeza o migrañas?" if "tensionales" in q else q for q in b["qs"]]
+    _aud = _g(t="audience"); _aud["h2"] = "Osteopatía para cada necesidad"; _aud["eyebrow"] = "¿Para quién es la osteopatía?"
+    _est = _g(h="¿Qué es la osteopatía estructural?"); _vis = _g(h="¿Qué abarcan la osteopatía visceral, la craneal y la pediátrica?")
+    _est["list"] = ["Dolor de cabeza o migraña (ver [cefaleas y migraña](cefaleas-migrana))" if "tensional" in x else x for x in _est["list"]]
+    _tres = {"type": "explain", "eyebrow": "", "h2": "¿Cuáles son las tres vertientes de la osteopatía?", "_id": "tres-vertientes",
+             "paras": _est["paras"] + [x for x in _vis["paras"] if "bebés y niños" not in x],
+             "list_title": _est.get("list_title"), "list": _est.get("list")}
+    _order = [_g(h="¿Qué es la osteopatía?"), _g(t="mirror"), _aud, _g(h="¿Qué hace un osteópata?"), _tres,
+              _g(h="¿Qué técnicas utiliza la osteopatía?"), _g(t="phases")]
+    _figs = [b for b in _B if b.get("type") == "figure"]
+    _fmm = next(b for b in _figs if "menos" in str(b).lower())
+    _fco = next(b for b in _figs if b is not _fmm)
+    _order += [_fmm, _g(h="¿Cómo puede ayudar la osteopatía en el dolor crónico?"),
+               _g(h="¿Puede un dolor de brazo o de pierna nacer en la columna?"), _g(h="¿Puede un dolor de espalda venir de una víscera?"), _fco,
+               _g(h="¿Por qué se dice que la osteopatía trabaja de forma global?"), _g(h="¿Cómo trabaja el osteópata con las manos?")]
+    _order += [b for b in _B if b.get("type") == "evidence"]
+    _drop = [_g(t="chips"), _est, _vis]
+    _rest = [b for b in _B if not any(b is o for o in _order) and not any(b is d for d in _drop)]
+    _p["blocks"] = [b for b in _order if b] + _rest
+
+# Rosa (4 dic 2026): pie del dibujo del sistema nervioso autónomo
+_CAP_SNA = "Interacción del sistema nervioso autónomo: el parasimpático, con el [nervio vago](nervio-vago), favorece el reposo y la digestión; el simpático prepara el cuerpo para la alerta y la acción."
+for _p in PAGES:
+    for _b in _p["blocks"]:
+        if _b.get("type") == "figure" and _b.get("fig") == "columna_organos":
+            _b["caption"] = _CAP_SNA

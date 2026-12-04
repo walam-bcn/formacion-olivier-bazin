@@ -523,3 +523,6 @@ SEO["salud-pelvica-urogenital-enfoque-del-curso"].update({"title": "Formación e
     "desc": "Formación en suelo pélvico y manipulaciones urogenitales en Barcelona con Olivier Bazin, referente internacional. Temario, enfoque y salud pélvica."})
 URLS["salud-pelvica-urogenital-enfoque-del-curso"] = "formacion-suelo-pelvico"
 CA_SLUG["salud-pelvica-urogenital-enfoque-del-curso"] = "formacio-sol-pelvia"
+
+# Rosa (4 dic 2026): resumen de osteopatía sin sesión ni precio, con dolor de cabeza o migrañas
+SEO["osteopatia-sarria-sant-gervasi"]["quick"] = "En WA LAM, en Sarrià–Sant Gervasi (Barcelona), la osteopatía se utiliza en el dolor lumbar y cervical, el dolor de cabeza o las migrañas y las limitaciones de movilidad, combinando técnicas estructurales, viscerales y craneosacrales según la valoración."

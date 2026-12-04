@@ -611,3 +611,161 @@ def estados_sna(tr):
 
 
 FIGS["estados_sna"] = estados_sna
+
+
+# ================================================================ versiones 2 (Rosa, 4 dic 2026): copias fieles de sus dibujos de referencia
+import math as _m
+
+
+def _spine_side(x0, y0, H, s=1.0):
+    """Columna de perfil con curvas fisiológicas (lordosis cervical, cifosis dorsal, lordosis lumbar), sacro y cóccix."""
+    def cx(t):  # desplazamiento horizontal según la altura relativa (0 arriba, 1 abajo)
+        return x0 + s * (14 * _m.sin(t * _m.pi * 2.0 - 0.25) - 10 * t)
+    out = []
+    n = 24
+    hs = [9] * 7 + [11] * 12 + [14] * 5
+    ws = [16] * 7 + [20] * 12 + [26] * 5
+    tot = sum(h + 3 for h in hs)
+    y = y0
+    for i in range(n):
+        h = hs[i] * s * H / (tot * s) * s if False else hs[i] * H / tot
+        w = ws[i] * s
+        t = (y - y0 + h / 2) / H
+        xc = cx(t)
+        xn = cx(min(1, t + 0.01)); ang = _m.degrees(_m.atan2(xn - xc, 0.01 * H))
+        g = f'<g transform="translate({xc:.1f},{y + h/2:.1f}) rotate({-ang:.1f})">'
+        sp = 0.9 * w if i >= 7 else 0.75 * w
+        g += (f'<path d="M{-w*0.15:.1f} {-h*0.25:.1f} L{-sp:.1f} {h*0.55:.1f} L{-sp+3*s:.1f} {h*0.85:.1f} L{-w*0.1:.1f} {h*0.3:.1f} Z" '
+              f'fill="#fff" stroke="{PET}" stroke-width="0.9" stroke-linejoin="round"/>')
+        g += (f'<path d="M{-w*0.35:.1f} {-h*0.1:.1f} q{-w*0.25:.1f} {-h*0.3:.1f} {-w*0.45:.1f} {-h*0.05:.1f}" fill="none" stroke="{PET}" stroke-width="0.7"/>')
+        g += (f'<rect x="{-w*0.1:.1f}" y="{-h/2:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{h*0.35:.1f}" fill="#fff" stroke="{PET}" stroke-width="1"/>'
+              f'<path d="M{w*0.05:.1f} {-h*0.15:.1f} h{w*0.7:.1f}" stroke="{PET}" stroke-width="0.5" opacity=".55"/>')
+        g += '</g>'
+        out.append(g)
+        y += h + 3 * H / tot
+    # sacro y cóccix
+    t = 1.0; xs = cx(t)
+    out.append(f'<path d="M{xs-6*s:.1f} {y:.1f} C{xs+26*s:.1f} {y+8*s:.1f} {xs+22*s:.1f} {y+40*s:.1f} {xs+4*s:.1f} {y+62*s:.1f} '
+               f'C{xs-6*s:.1f} {y+70*s:.1f} {xs-14*s:.1f} {y+55*s:.1f} {xs-16*s:.1f} {y+40*s:.1f} C{xs-18*s:.1f} {y+20*s:.1f} {xs-14*s:.1f} {y+6*s:.1f} {xs-6*s:.1f} {y:.1f} Z" '
+               f'fill="#fff" stroke="{PET}" stroke-width="1"/>')
+    for k in range(3):
+        yy = y + (16 + k * 14) * s
+        out.append(f'<path d="M{xs-12*s:.1f} {yy:.1f} q{12*s:.1f} {3*s:.1f} {24*s:.1f} {-2*s:.1f}" fill="none" stroke="{PET}" stroke-width="0.6"/>')
+    out.append(f'<path d="M{xs+2*s:.1f} {y+64*s:.1f} q{-2*s:.1f} {14*s:.1f} {-10*s:.1f} {22*s:.1f}" fill="none" stroke="{PET}" stroke-width="2.2" stroke-linecap="round"/>')
+    return "".join(out)
+
+
+def menos_mas(tr):
+    W, H = 760, 460
+    cx = 380
+    menos = [tr("estrés"), tr("cansancio"), tr("tensión"), tr("rigidez"), tr("sobrecarga"), tr("dolor")]
+    mas = [tr("vitalidad"), tr("flexibilidad"), tr("energía"), tr("movilidad"), tr("bienestar"), tr("descanso")]
+    GOLD = "#0a9fa2"
+    b = [f'<rect width="{W}" height="{H}" fill="#fff"/>',
+         f'<circle cx="{cx}" cy="{H/2+8}" r="165" fill="{SAND}"/>',
+         _spine_side(cx + 6, 40, 300, 1.05),
+         _t(cx - 175, 92, tr("MENOS"), 20, 600, CORAL, "middle", 'letter-spacing="2"'),
+         _t(cx + 175, 92, tr("MÁS"), 20, 600, GOLD, "middle", 'letter-spacing="2"')]
+    for i, s in enumerate(menos):
+        b.append(_t(cx - 175, 140 + i * 50, s, 17, 400, PET, "middle"))
+    for i, s in enumerate(mas):
+        b.append(_t(cx + 175, 140 + i * 50, s, 17, 400, PET, "middle"))
+    return _svg(W, H, "".join(b), tr("Menos estrés y dolor, más vitalidad y movilidad"))
+
+
+# --- iconos de órganos (siluetas sencillas, color petróleo)
+def _ico(kind, x, y, s=1.0):
+    P = PET
+    g = f'<g transform="translate({x:.1f},{y:.1f}) scale({s})">'
+    g += f'<circle r="21" fill="{BONE}"/>'
+    if kind == "ojo":
+        g += f'<path d="M-14 0 Q0 -11 14 0 Q0 11 -14 0 Z" fill="#fff" stroke="{P}" stroke-width="1.6"/><circle r="5" fill="{P}"/><path d="M-10 -9 l-3 -4 M0 -11 v-5 M10 -9 l3 -4" stroke="{P}" stroke-width="1.4" stroke-linecap="round"/>'
+    elif kind == "boca":
+        g += f'<path d="M-13 -2 Q-6 -9 0 -5 Q6 -9 13 -2 Q0 4 -13 -2 Z" fill="{P}"/><path d="M-12 0 Q0 13 12 0" fill="none" stroke="{P}" stroke-width="3"/>'
+    elif kind == "corazon":
+        g += f'<path d="M0 12 C-17 0 -14 -12 -6 -12 C-2 -12 0 -9 0 -7 C0 -9 2 -12 6 -12 C14 -12 17 0 0 12 Z" fill="{P}"/><path d="M2 -12 v-5 M-3 -12 v-4" stroke="{P}" stroke-width="2.5" stroke-linecap="round"/>'
+    elif kind == "pulmones":
+        g += f'<path d="M-3 -13 v8" stroke="{P}" stroke-width="2.4"/><path d="M-4 -5 C-14 -6 -16 8 -14 13 C-10 15 -5 13 -4 9 Z" fill="{P}"/><path d="M4 -5 C14 -6 16 8 14 13 C10 15 5 13 4 9 Z" fill="{P}"/><path d="M-3 -13 h6 v8" stroke="{P}" stroke-width="2.4" fill="none"/>'
+    elif kind == "estomago":
+        g += f'<path d="M-4 -14 v6 C-12 -6 -14 6 -6 11 C2 15 12 9 13 1 C14 -6 7 -9 3 -5 C1 -3 2 -10 2 -14 Z" fill="{P}"/>'
+    elif kind == "higado":
+        g += f'<path d="M-15 -6 C-8 -12 10 -12 15 -8 C14 0 6 9 -2 10 C-10 9 -16 2 -15 -6 Z" fill="{P}"/><circle cx="6" cy="8" r="3.5" fill="{TQ}"/>'
+    elif kind == "intestino":
+        g += f'<rect x="-14" y="-12" width="28" height="24" rx="7" fill="none" stroke="{P}" stroke-width="3.2"/><path d="M-7 -4 q3 -4 6 0 t6 0 M-7 4 q3 -4 6 0 t6 0" fill="none" stroke="{P}" stroke-width="2.4"/>'
+    elif kind == "vejiga":
+        g += f'<path d="M0 -12 C10 -12 13 -1 11 5 C9 11 -9 11 -11 5 C-13 -1 -10 -12 0 -12 Z" fill="{P}"/><path d="M-6 -12 l-5 -5 M6 -12 l5 -5 M0 10 v6" stroke="{P}" stroke-width="2" stroke-linecap="round"/>'
+    elif kind == "pelvis":
+        g += f'<path d="M-12 -10 C-8 -3 -4 -2 0 -2 C4 -2 8 -3 12 -10 M0 -2 V12 M-6 12 h12" fill="none" stroke="{P}" stroke-width="2.6" stroke-linecap="round"/><circle cx="-13" cy="-11" r="3" fill="{P}"/><circle cx="13" cy="-11" r="3" fill="{P}"/>'
+    elif kind == "rinon":
+        g += f'<path d="M-2 -13 C-14 -13 -14 13 -2 13 C4 13 5 6 2 3 C0 1 0 -1 2 -3 C5 -6 4 -13 -2 -13 Z" fill="{P}"/><path d="M-9 -15 q5 -6 11 -2" fill="{TQ}" stroke="{TQ}" stroke-width="3"/>'
+    g += '</g>'
+    return g
+
+
+def columna_organos(tr):
+    """Interacción del sistema nervioso autónomo: parasimpático (izquierda) y simpático (derecha)."""
+    W, H = 900, 780
+    cx = 450
+    b = [f'<rect width="{W}" height="{H}" fill="#fff"/>']
+    # cerebro
+    b.append(f'<path d="M{cx-62} 92 C{cx-70} 50 {cx-30} 28 {cx} 34 C{cx+40} 22 {cx+78} 50 {cx+68} 96 C{cx+64} 122 {cx+30} 130 {cx+10} 124 '
+             f'C{cx-10} 132 {cx-50} 128 {cx-62} 92 Z" fill="{BONE}" stroke="{PET}" stroke-width="1.6"/>')
+    for d in ["M-48 70 q12 -14 26 -4 q10 -14 24 -2", "M-40 96 q14 -10 24 0 q10 -12 26 -2 q10 -10 22 4", "M-10 46 q4 14 -6 26 q12 8 6 22",
+              "M20 44 q-6 14 6 24 q-10 12 4 26", "M44 62 q-10 10 0 22", "M-56 84 q8 -2 10 8"]:
+        b.append(f'<path d="{d}" transform="translate({cx},0)" fill="none" stroke="{PET}" stroke-width="1.1" stroke-linecap="round"/>')
+    b.append(f'<path d="M{cx+30} 118 C{cx+56} 120 {cx+60} 140 {cx+40} 144 C{cx+28} 146 {cx+20} 136 {cx+30} 118 Z" fill="{BONE}" stroke="{PET}" stroke-width="1.2"/>')
+    # médula y columna frontal
+    top = 150
+    spine, cen, bot = _spine_front(cx, top, 1.05)
+    b.append(f'<path d="M{cx} 124 V{bot-10}" stroke="{TQ}" stroke-width="3"/>')
+    b.append(spine)
+    b.append(_t(cx - 250, 40, tr("PARASIMPÁTICO"), 15, 600, CORAL, "middle", 'letter-spacing="2"'))
+    b.append(_t(cx - 250, 60, tr("reposo y digestión"), 13, 300, CORAL, "middle"))
+    b.append(_t(cx + 250, 40, tr("SIMPÁTICO"), 15, 600, "#0a9fa2", "middle", 'letter-spacing="2"'))
+    b.append(_t(cx + 250, 60, tr("alerta y acción"), 13, 300, "#0a9fa2", "middle"))
+    left = [("ojo", 110, "C1", tr("Contrae las pupilas"), tr("y estimula las lágrimas")),
+            ("boca", 185, "C2", tr("Estimula la salivación"), ""),
+            ("corazon", 260, "T2", tr("Reduce el ritmo"), tr("cardiaco")),
+            ("pulmones", 335, "T3", tr("Contrae las vías"), tr("respiratorias")),
+            ("estomago", 410, "T6", tr("Estimula la digestión"), ""),
+            ("higado", 485, "T8", tr("Estimula la vesícula"), tr("biliar y el páncreas")),
+            ("intestino", 560, "T11", tr("Estimula el peristaltismo"), ""),
+            ("vejiga", 640, "S", tr("Contrae la vejiga"), ""),
+            ("pelvis", 720, "S", tr("Estimula la excitación"), tr("sexual"))]
+    right = [("ojo", 110, "C2", tr("Dilata las pupilas"), ""),
+             ("boca", 185, "C3", tr("Inhibe la salivación"), ""),
+             ("corazon", 260, "T2", tr("Acelera el ritmo"), tr("cardiaco")),
+             ("pulmones", 335, "T4", tr("Dilata las vías"), tr("respiratorias")),
+             ("estomago", 410, "T6", tr("Inhibe la digestión"), ""),
+             ("higado", 485, "T8", tr("Estimula la liberación"), tr("de glucosa")),
+             ("rinon", 560, "T10", tr("Libera adrenalina"), tr("y noradrenalina")),
+             ("intestino", 640, "T12", tr("Inhibe el peristaltismo"), ""),
+             ("vejiga", 720, "L1", tr("Relaja la vejiga"), "")]
+    def conn(x1, y1, x2, y2):
+        mx = (x1 + x2) / 2
+        return f'<path d="M{x1:.1f} {y1:.1f} C{mx:.1f} {y1:.1f} {mx:.1f} {y2:.1f} {x2:.1f} {y2:.1f}" fill="none" stroke="{SAGE}" stroke-width="1.3"/>'
+    vx = cx - 70  # tronco del nervio vago (parasimpático craneal)
+    b.append(f'<path d="M{cx-14} 126 C{vx} 140 {vx} 170 {vx} 200 V570" fill="none" stroke="{CORAL}" stroke-width="2" stroke-dasharray="1 0"/>')
+    b.append(_t(vx - 10, 380, tr("nervio vago"), 12, 500, CORAL, "middle", f'transform="rotate(-90 {vx-10} 380)"'))
+    for kind, y, lvl, l1, l2 in left:
+        ix = cx - 190
+        if kind in ("ojo", "boca"):
+            b.append(conn(cx - 30, 112 if kind == "ojo" else 122, ix + 22, y))
+        elif kind in ("vejiga", "pelvis"):
+            b.append(conn(cx - 18, cen["S"] + (0 if kind == "vejiga" else 14), ix + 22, y))
+        else:
+            b.append(conn(vx, y, ix + 22, y))
+        b.append(_ico(kind, ix, y))
+        b.append(_t(ix - 32, y - 2, l1, 13.5, 400, PET, "end"))
+        if l2: b.append(_t(ix - 32, y + 15, l2, 13.5, 400, PET, "end"))
+    for kind, y, lvl, l1, l2 in right:
+        ys = cen.get(lvl, cen["S"])
+        ix = cx + 190
+        b.append(conn(cx + 16, ys, ix - 22, y))
+        b.append(_ico(kind, ix, y))
+        b.append(_t(ix + 32, y - 2, l1, 13.5, 400, PET, "start"))
+        if l2: b.append(_t(ix + 32, y + 15, l2, 13.5, 400, PET, "start"))
+    return _svg(W, H, "".join(b), tr("Interacción del sistema nervioso autónomo con los órganos"))
+
+FIGS["menos_mas"] = menos_mas
+FIGS["columna_organos"] = columna_organos
